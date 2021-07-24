@@ -1,6 +1,13 @@
+# In this page: 
+- [Clone the repository to your computer](#clone-the-repository-to-your-computer)
+- [Ask for permission](#ask-for-permission)
+- [Create a branch](#create-a-branch)
+- [Create a pull request] (#all-done-with-your-branch--want-to-merge-to-main-create-a-pull-request)
+
 ## Clone the repository to your computer 
-The first step to have the R code, you would need to clone the project to your computer. To do this:
-1. 
+The first step to have the R code, you would need to clone the project to your computer. 
+1. Open R studio. Go to **File > New Project ...**
+ ![navigate](https://user-images.githubusercontent.com/45517534/126873658-35b1b2f9-0d84-4b85-8755-86b70ec563bd.png)
 2.
 3.
 
