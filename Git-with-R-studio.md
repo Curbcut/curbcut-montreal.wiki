@@ -21,7 +21,11 @@ To protect the production version of this project, we use branches to separate c
 
 ## All done with your branch & want to merge to main? Create a pull request! 
 1. Click on the [Pull requests] tab on https://github.com/MSSI-urban/Sus/ or go to https://github.com/MSSI-urban/Sus/pulls
-2. Click on **New pull request**
+2. Click on **New pull request**.
+![new pull request](https://user-images.githubusercontent.com/45517534/126873510-be2c8855-3545-436e-b76d-c505305f3427.png)
 3. Compare your branch
-![compare branch](https://user-images.githubusercontent.com/45517534/126872857-ec611dba-23f6-4db8-84a9-7c5faead2d54.png)
-![able to merge](https://user-images.githubusercontent.com/45517534/126872955-ea8d8b54-b61c-4f7f-8a4a-c0eff600f55d.png)
+
+   ![compare branch](https://user-images.githubusercontent.com/45517534/126872857-ec611dba-23f6-4db8-84a9-7c5faead2d54.png)
+
+    If everything looks good it should say **Able to merge**, then click on **Create pull request**
+    ![able to merge](https://user-images.githubusercontent.com/45517534/126873253-6c2bd3fc-d4a7-4331-85e6-416c5ac46885.png)
