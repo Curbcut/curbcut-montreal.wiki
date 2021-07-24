@@ -2,7 +2,7 @@
 - [Clone the repository to your computer](#clone-the-repository-to-your-computer)
 - [Ask for permission](#ask-for-permission)
 - [Create a branch](#create-a-branch)
-- [Create a pull request] (#all-done-with-your-branch--want-to-merge-to-main-create-a-pull-request)
+- [Create a pull request](#all-done-with-your-branch--want-to-merge-to-main-create-a-pull-request)
 
 ## Clone the repository to your computer 
 The first step to have the R code, you would need to clone the project to your computer. 
