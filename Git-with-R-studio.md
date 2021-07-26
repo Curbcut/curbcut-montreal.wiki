@@ -8,7 +8,8 @@
 
 ## Clone the repository to your computer 
 The first step to have the R code, you would need to clone the project to your computer. 
-1. Open R studio. Go to **File > New Project ... > Version Control > Git**. (🚨 Git not found? [Here is the solution.](https://github.com/MSSI-urban/Sus/wiki/Git-Troubleshooting#git-not-found))
+1. Open R studio. Go to **File > New Project ... > Version Control > Git**.  
+(🚨 Git not found? [Here is the solution.](https://github.com/MSSI-urban/Sus/wiki/Git-Troubleshooting#git-not-found))
 2. Fill in the URL & name. **Browse** to select a folder of your choice. **Create Project**.
 
 Field                      |  Value
@@ -32,12 +33,12 @@ Yayy, now you are a collaborator. 🎉
 ### Create a branch
 To protect the production version of this project, we use branches to separate collaborators' work.
 
-1. Make sure you are on `main`. 2. Pull the most recent project. 3. Click on the purple icon.
+1. Make sure you are on `main`. 2. Pull the most recent project. 3. Click on the purple icon.  
 
 ![](https://user-images.githubusercontent.com/45517534/127046936-240d4bae-e70e-4d28-befc-460d82e19aba.png)
 
-4. Let's name our branch `yeh`. 5. `Add Remote...` with the same name. 6. Click Add and Create! 
-
+4. Let's name our branch `yeh`. 5. `Add Remote...` with the same name. 6. Click Add and Create!  
+ 
 ![](https://user-images.githubusercontent.com/45517534/127047847-bb2493dd-e8e4-4a6f-967b-554cc8d713da.png) | ![](https://user-images.githubusercontent.com/45517534/127047760-20b5555d-2147-4330-b46d-8b353915bbf9.png) 
 :-------------------------:|:-------------------------:
 
@@ -70,5 +71,5 @@ You are done! Professors will review and merge your request. 🎉
 
 
 # FAQ
-Q: Will I lose my commits if I committed before creating a branch?
+Q: Will I lose my commits if I committed before creating a branch?  
 A: No you will not! 😃 
