@@ -8,5 +8,6 @@ Q: I have Git installed but cannot use it in R studio.
 
 A: 
 1. Go to Terminal tab in R studio (on the right of Console tab). Type in `which git` (press Enter). Copy the path shown. (e.g. On macOS it is usually: `/usr/local/bin/git`
-2. Go to **Preferences > Git/SVN > In Git executable field**, **Browse** to the path you've copied. Apply and you are done! 
+2. Go to **Preferences > Git/SVN > Git executable field**, **Browse** to the path you've copied. Click Apply and you are done! 
+
 ![](https://user-images.githubusercontent.com/45517534/127044577-0bfc07c2-fb02-4853-9c1f-3e4a87376761.png)
