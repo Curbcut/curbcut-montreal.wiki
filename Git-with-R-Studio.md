@@ -7,7 +7,7 @@
 - [FAQ](#faq)
 
 ## Clone the repository to your computer 
-The first step to have the R code, you would need to clone the project to your computer. 
+To have the R code, the first step is to clone the project to your computer. 
 1. Open R studio. Go to **File > New Project ... > Version Control > Git**.  
 (🚨 Git not found? [Here is the solution.](https://github.com/MSSI-urban/Sus/wiki/Git-Troubleshooting#git-not-found))
 2. Fill in the URL & name. **Browse** to select a folder of your choice. **Create Project**.
