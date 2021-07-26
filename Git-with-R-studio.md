@@ -57,7 +57,7 @@ Now you can push!
 Pushed! 🎉 
 
 ## Finally done with your work & want to merge to main? Create a pull request! 
-1. Click on the [Pull requests] tab on https://github.com/MSSI-urban/Sus/ or go to https://github.com/MSSI-urban/Sus/pulls
+1. Click on the [**Pull requests**] tab on https://github.com/MSSI-urban/Sus/ or go to https://github.com/MSSI-urban/Sus/pulls.
 2. Click on **New pull request**.
 ![new pull request](https://user-images.githubusercontent.com/45517534/126873510-be2c8855-3545-436e-b76d-c505305f3427.png)
 3. Compare your branch
