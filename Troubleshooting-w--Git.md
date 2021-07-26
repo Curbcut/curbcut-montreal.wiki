@@ -2,8 +2,10 @@
 - [Git not found](#git-not-found)
 
 ## Git not found
+
 I have Git installed but cannot use it in R studio.
 Error: 
+
 ![](https://user-images.githubusercontent.com/45517534/127044559-60a0b54e-76ef-46e6-b847-4534ae5dfe34.png)
 
 Solution: 
