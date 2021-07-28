@@ -78,6 +78,7 @@ You are done! Professors will review and merge your request. 🎉
 ##### Q: Will I lose my commits if I committed before creating a branch?  
 A: No you will not! 😃 
 ##### Q: What is Pull & Push?  
-A: You can think of Pull/Push as login/logout for Github. At the beginning of the workday, you do a pull to get the most recent version of the project. At the end of the day, you push the changes made during the day. 🚨 Good practice: Remember to always pull before you push!! 😃 
+A: You can think of Pull / Push as login / logout for Github. At the beginning of the workday, you do a pull (get yourself the most updated version of the project). At the end of your day, you push the changes made during the day.  
+🚨 Good practice: Always pull before you push! 😃 
 ##### Q: What is a Pull request?  
 A: You can think of a pull request as 'I am done with my part of the project and I want it published!' or 'I have a big chunk of code that I want in the published version'. In those cases, create a pull request! 😃 
