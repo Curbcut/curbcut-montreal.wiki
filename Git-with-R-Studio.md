@@ -2,7 +2,7 @@
 - [Clone the repository to your computer](#clone-the-repository-to-your-computer)
 - [Ask for permission](#ask-for-permission)
 - [Create a branch](#create-a-branch)
-- [Push to Github](#push-to-github)
+- [Pull & Push to Github](#pull--push-to-github)
 - [Create a pull request](#all-done-with-your-branch--want-to-merge-to-main-create-a-pull-request)
 - [FAQ](#faq)
 
@@ -44,7 +44,9 @@ To protect the production version of this project, we use branches to separate c
 
 You should see it now as in the 3rd image. Donezo! 🎉 
 
-## Push to Github
+## Pull & Push to Github
+🚨 [What is Pull & Push?](#q-what-is-pull--push)
+
 Before we `push`, we always do a `pull` to make sure we have the most recent version of the project.
 1. Make sure you are on your LOCAL branch in R studio.  
 ![](https://user-images.githubusercontent.com/45517534/127359783-c16e8d82-981d-496d-9bd0-2d954545bf30.png)
@@ -58,6 +60,7 @@ Now you can push!
 Pushed! 🎉 
 
 ## Finally done with your work & want to merge to main? Create a pull request! 
+🚨 [What is a Pull request?](#q-what-is-a-pull-request)   
 1. Click on the [**Pull requests**] tab on https://github.com/MSSI-urban/Sus/ or go to https://github.com/MSSI-urban/Sus/pulls.
 2. Click on **New pull request**.
 ![new pull request](https://user-images.githubusercontent.com/45517534/126873510-be2c8855-3545-436e-b76d-c505305f3427.png)
@@ -72,5 +75,9 @@ You are done! Professors will review and merge your request. 🎉
 
 
 # FAQ
-Q: Will I lose my commits if I committed before creating a branch?  
+##### Q: Will I lose my commits if I committed before creating a branch?  
 A: No you will not! 😃 
+##### Q: What is Pull & Push?  
+A: You can think of Pull/Push as login/logout for Github. At the beginning of the workday, you do a pull to get the most recent version of the project. At the end of the day, you push the changes made during the day. 🚨 Good practice: Remember to always pull before you push!! 😃 
+##### Q: What is a Pull request?  
+A: You can think of a pull request as 'I am done with my part of the project and I want it published!' or 'I have a big chunk of code that I want in the published version'. In those cases, create a pull request! 😃 
