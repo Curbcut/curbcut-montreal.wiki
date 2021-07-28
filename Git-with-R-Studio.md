@@ -39,14 +39,15 @@ To protect the production version of this project, we use branches to separate c
 
 4. Let's name our branch `yeh`. 5. `Add Remote...` with the same name. 6. Click Add and Create!  
  
-![](https://user-images.githubusercontent.com/45517534/127047847-bb2493dd-e8e4-4a6f-967b-554cc8d713da.png) | ![](https://user-images.githubusercontent.com/45517534/127047760-20b5555d-2147-4330-b46d-8b353915bbf9.png) 
-:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/45517534/127047847-bb2493dd-e8e4-4a6f-967b-554cc8d713da.png) | ![](https://user-images.githubusercontent.com/45517534/127047760-20b5555d-2147-4330-b46d-8b353915bbf9.png) | ![](https://user-images.githubusercontent.com/45517534/127359783-c16e8d82-981d-496d-9bd0-2d954545bf30.png)
+:-------------------------:|:-------------------------:|:-------------------------:
 
-Donezo! 🎉 
+You should see it now as in the 3rd image. Donezo! 🎉 
 
 ## Push to Github
 Before we `push`, we always do a `pull` to make sure we have the most recent version of the project.
-1. Make sure you are on your LOCAL branch in R studio.
+1. Make sure you are on your LOCAL branch in R studio.  
+![](https://user-images.githubusercontent.com/45517534/127359783-c16e8d82-981d-496d-9bd0-2d954545bf30.png)
 2. Go to Terminal tab in R studio (on the right of Console tab).
 3. Type in `git pull --rebase origin main`. Press Enter.
 
